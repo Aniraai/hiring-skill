@@ -13,7 +13,7 @@ Use `$hiring-skill` to tailor a LaTeX résumé to a job posting and draft outrea
 Clone the repository or download it using **Code → Download ZIP** on GitHub.
 
 ```bash
-git clone https://github.com/Aniraai/codex-hiring-skill.git
+git clone https://github.com/Aniraai/hiring-skill.git
 ```
 
 Choose how you want to use the skill.
