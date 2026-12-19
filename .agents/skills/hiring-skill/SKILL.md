@@ -1,5 +1,5 @@
 ---
-name: hiring
+name: hiring-skill
 description: Use when the user shares a job posting, wants a LaTeX résumé tailored to a role, or asks for relevant company employees and personalized application outreach drafts.
 ---
 
